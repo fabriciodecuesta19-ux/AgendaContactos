@@ -80,3 +80,11 @@ npm run dev
 - Kevin: actualización de documentación y configuración.
 
 - Esdras: revisión de la estructura del proyecto y documentación de instalación.
+
+## Enlaces del proyecto
+
+- Repositorio: https://github.com/fabriciodecuesta19-ux/AgendaContactos
+
+- Aplicación publicada: https://fabriciodecuesta19-ux.github.io/AgendaContactos/
+
+- API REST: https://agenda-fc26.atwebpages.com/api
