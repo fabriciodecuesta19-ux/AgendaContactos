@@ -1,0 +1,30 @@
+
+# Dependencias de Node.js
+node_modules/
+
+# Archivos de compilación
+dist/
+
+# Variables y configuraciones privadas
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Configuración del editor
+.vscode/
+
+# Fotografías cargadas durante las pruebas
+backend/api/uploads/usuarios/*
+backend/api/uploads/contactos/*
+
+# Mantener las carpetas en el repositorio
+!backend/api/uploads/usuarios/.gitkeep
+!backend/api/uploads/contactos/.gitkeep
+
+# Credenciales locales
+backend/api/config/.env
