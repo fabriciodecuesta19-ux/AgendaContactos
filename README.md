@@ -72,3 +72,11 @@ npm run dev
 - De Cuesta Hernández Fabricio
 - Monzón Perez Kevin
 - Gonzalez Vazquez Esdras Ulises
+
+## Colaboración del equipo
+
+- Fabricio: integración y despliegue del proyecto.
+
+- Kevin: actualización de documentación y configuración.
+
+- Esdras: revisión de la estructura del proyecto y documentación de instalación.
