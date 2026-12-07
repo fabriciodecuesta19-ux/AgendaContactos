@@ -1,4 +1,4 @@
 
 {
-  "apiBaseUrl": "http://localhost/AgendaContactos/backend/api"
+  "API_URL": "http://agenda-fc26.atwebpages.com/api"
 }

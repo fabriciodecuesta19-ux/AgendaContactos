@@ -17,11 +17,11 @@ export async function obtenerApiUrl() {
 
     const configuracion = await respuesta.json()
 
-    if (!configuracion.apiBaseUrl) {
-      throw new Error('No se encontró apiBaseUrl en config.json')
+    if (!configuracion.API_URL) {
+      throw new Error('No se encontró API_URL en config.json')
     }
 
-    apiBaseUrl = configuracion.apiBaseUrl.replace(/\/+$/, '')
+    apiBaseUrl = configuracion.API_URL.replace(/\/+$/, '')
 
     return apiBaseUrl
 
