@@ -52,7 +52,7 @@ AgendaContactos/
 1. Clonar el repositorio.
 2. Colocar el proyecto en el directorio de Laragon.
 3. Crear la base de datos MySQL.
-4. Configurar las credenciales de conexión en `backend/api/config/database.php`.
+4. Configurar las credenciales de conexión a MySQL en el archivo backend/api/config/.env.
 5. Configurar la dirección de la API en `frontend/public/config.json`.
 6. Iniciar Apache y MySQL desde Laragon.
 7. Instalar las dependencias del frontend:
